@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Remix: Retro Arcade Arena",
+  "description": "A retro-styled arcade game with fully customizable controller keybinds, retro synthesized sound effects, a CRT mode, and an interactive gaming arena.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
